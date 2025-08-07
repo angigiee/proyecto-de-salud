@@ -1,0 +1,88 @@
+body{
+    background-color: #fadad9;
+    margin: 0;
+    background-size: cover;
+}
+
+header{
+    display: flex;
+    background-color: #ce6f79;
+    justify-content: space-between;
+    height: 120px;
+    align-items: center;
+    padding: 10px;
+}
+nav a{
+    color: #590d22;
+    text-decoration: none;
+    font-size: x-large;
+}
+nav a:hover{
+    color: #800f2f;
+}
+
+.imagen {
+    position: relative; 
+    width: 100%;
+    height: auto;
+    font-size: 72px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.imagen img {
+    width: 100%;
+    display: block; 
+}
+.imagen .cont {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%; /* ← ocupa toda la altura de la imagen */
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.3); /* filtro */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fadad9; /* para que se vea el texto sobre el filtro */
+    text-align: center;
+}
+
+.informacion{
+    display: flex;            
+    justify-content: center; 
+    gap: 30px;  
+}
+.izquierda{
+    gap: 20px; 
+    display: flex;
+    flex-direction: column;  /* pone los divs uno debajo del otro */    
+}
+.primera, .segunda{
+    margin-top: 20px;
+    width: 550px;
+    font-size: larger;
+    border-radius: 15px;
+    padding: 20px;
+    color:#fadad9;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+}
+.primera{
+    background-color: #a4133c;
+}
+.segunda{
+    background-color: #ff4d6d;
+}
+.tercera{
+    margin-top: 20px;
+    border-radius: 15px;
+    font-size: larger;
+    width: 720px;
+    background-color: #ff758f;
+    padding: 20px;
+    color:#fadad9;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+}
+.tercera img{
+    width: 400px;
+    display: block;      /* para que el margin auto funcione bien */
+    margin: 0 auto;
+}
